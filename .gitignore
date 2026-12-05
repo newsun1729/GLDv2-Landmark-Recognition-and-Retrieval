@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# PyTorch and training artifacts
+trained_outputs/
+training_outputs/
+weights_cache/
+wandb/
+runs/
+checkpoints/
+*.ckpt
+*.pt
+*.onnx
+*.pb
+*.tflite
+
+# Serialized caches and datasets
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Editors and OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*.swo
+
+# Logs and crash dumps
+*.log
+logs/
+core
+core.*
+
+# Dataset
+GLDv2_subset_224x224/
+
+# Model weights
+**/inference_results/
+**/pretrained_weights/
+**/trained_pretrained_transfer_learning
